@@ -15,5 +15,24 @@
     <string name="hint_alamat_siswa">Alamat Siswa*</string>
     <string name="hint_telpon_siswa">Telpon Siswa*</string>
 
+    <string name="label_nama_siswa">Nama Siswa :</string>
+    <string name="label_alamat_siswa">Alamat Siswa :</string>
+    <string name="label_telpon_siswa">Telpon Siswa :</string>
 
+    <string name="required_field">required_field</string>
+    <string name="deskripsi_no_item">Tidak ada data Siswa. Tap + untuk menambah data</string>
+
+    <!-- Tombol & Dialog Konfirmasi -->
+    <string name="btn_submit">Submit</string>
+    <string name="update">Edit</string>
+    <string name="delete">Hapus</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="attention">Perhatian !</string>
+    <string name="tanya">Apakah yakin akan menghapus ini ?</string>
+
+    <!-- Pesan Error -->
+    <string name="gagal_loading">Gagal Loading</string>
+    <string name="gagal_simpan">Gagal menyimpan data. Periksa koneksi internet dan rules Firestore.</string>
+    <string name="gagal_hapus">Gagal menghapus data. Periksa koneksi internet dan rules Firestore.</string>
 </resources>
