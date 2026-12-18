@@ -1,0 +1,9 @@
+<resources>
+    <!-- Aplikasi & Navigasi -->
+    <string name="app_name">Data Firebase</string>
+    <string name="back">back</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading..</string>
+
+
+</resources>
