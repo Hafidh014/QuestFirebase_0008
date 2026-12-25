@@ -113,3 +113,17 @@ fun HomeBody(
     }
 }
 
+@Composable
+fun LoadingScreen(modifier: Modifier = Modifier){
+    Box(
+        modifier = modifier.fillMaxSize(),
+        contentAlignment = Alignment.Center
+    ){
+        Image(
+            modifier = Modifier.size(200.dp),
+            painter = painterResource(R.drawable.loading_img),
+            contentDescription = stringResource(R.string.loading)
+        )
+    }
+}
+
